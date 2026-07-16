@@ -12,7 +12,7 @@ import { AuthService } from '../../../core/services/auth.service';
     <div class="min-vh-100 d-flex align-items-center justify-content-center bg-light">
       <div class="card shadow" style="width:380px;">
         <div class="card-body p-4">
-          <h4 class="card-title mb-4 text-center fw-bold"><i class="bi bi-box-seam text-primary"></i> Supply Chain</h4>
+          <h4 class="card-title mb-4 text-center fw-bold"><i class="bi bi-box-seam text-primary"></i> US IBM Supply Chain</h4>
           <h6 class="text-muted text-center mb-4">Sign in to your account</h6>
 
           @if (error()) {
